@@ -18,7 +18,7 @@ I am an aspiring full-stack developer learning Git, building in public, and work
 
 Let's connect! You can follow my learning journey, see what I'm building next, and chat with me here:
 
-* **𝕏 (Twitter):** [@yourusername](https://x.com/EmmanuelPa2767)
+* **𝕏 (Twitter):** [@EmmanuelPa2767]
 * **💼 GitHub:** [github.com/yourusername](https://github.com/emmanuelthengumpillil)
 
 ---
