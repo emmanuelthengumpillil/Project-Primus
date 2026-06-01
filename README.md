@@ -13,20 +13,13 @@ I am an aspiring full-stack developer learning Git, building in public, and work
 
 ## 📈 My GitHub Stats
 
-<!-- PROFILE VIEWS COUNTER -->
-![Profile Views](https://komarev.com/ghvc/?username=yourusername&color=007acc&style=flat-square&label=Profile+Views)
-
-<!-- OPTIONAL: GITHUB STATS CARD -->
-![Your GitHub Stats](https://github-readme-stats.vercel.app/api?username=yourusername&show_icons=true&theme=radical)
-
----
 
 ## 🌐 Connect With Me
 
 Let's connect! You can follow my learning journey, see what I'm building next, and chat with me here:
 
-* **𝕏 (Twitter):** [@yourusername](https://x.com/yourusername)
-* **💼 GitHub:** [github.com/yourusername](https://github.com/yourusername)
+* **𝕏 (Twitter):** [@yourusername](https://x.com/EmmanuelPa2767)
+* **💼 GitHub:** [github.com/yourusername](https://github.com/emmanuelthengumpillil)
 
 ---
 
